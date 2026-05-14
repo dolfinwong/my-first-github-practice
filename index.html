@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dancing Puppy</title>
+  <style>
+    body {
+      background: #f7f0ff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 80px;
+    }
+
+    h1 {
+      color: #6a3fd1;
+    }
+
+    .puppy {
+      font-size: 120px;
+      animation: dance 0.6s infinite alternate;
+      display: inline-block;
+    }
+
+    @keyframes dance {
+      0% {
+        transform: rotate(-15deg) translateY(0px) scale(1);
+      }
+      50% {
+        transform: rotate(15deg) translateY(-25px) scale(1.1);
+      }
+      100% {
+        transform: rotate(-10deg) translateY(0px) scale(1);
+      }
+    }
+
+    .floor {
+      width: 300px;
+      height: 20px;
+      background: #d8c8ff;
+      margin: 30px auto;
+      border-radius: 50%;
+    }
+
+    .music {
+      font-size: 32px;
+      animation: float 1s infinite alternate;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(0);
+      }
+      to {
+        transform: translateY(-15px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>My Dancing Puppy</h1>
+
+  <div class="music">🎵 🎶 🎵</div>
+
+  <div class="puppy">🐶</div>
+
+  <div class="floor"></div>
+
+  <p>This puppy is dancing on my first GitHub project!</p>
+</body>
+</html>
